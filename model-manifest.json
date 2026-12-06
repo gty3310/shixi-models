@@ -1,0 +1,1291 @@
+{
+ "delivery": {
+  "encoder-epoch-99-avg-1.int8.onnx": {
+   "assembled_md5": "c9ecbe3dfb3e621fd9456c25bf27c567",
+   "assembled_path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx",
+   "assembled_size": 21621684,
+   "method": "split_parts_contents_api",
+   "note": "整件 21,621,684 字节超过当前通道单请求可传上限（整传与发行版附件均实测被断开），仓内以 2MiB 分片经 contents API 存放；按 parts 顺序拼接即为原文件，拼接后以整件 md5 校验。",
+   "part_size_bytes": 2097152,
+   "parts": [
+    {
+     "md5": "cd2adc005e722926333ba39ca4f0e336",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part00",
+     "size": 2097152
+    },
+    {
+     "md5": "c789327f63b22fb671c2cf27bf2aa427",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part01",
+     "size": 2097152
+    },
+    {
+     "md5": "69c577d9fb1614e9226027f6d02626fc",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part02",
+     "size": 2097152
+    },
+    {
+     "md5": "4e4598f1bca7f1498b478592d36ad1fa",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part03",
+     "size": 2097152
+    },
+    {
+     "md5": "2521d3a3531f2fa0ca6f3f90be4a8840",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part04",
+     "size": 2097152
+    },
+    {
+     "md5": "7be1597734205ec9b5324b7a985c9f8b",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part05",
+     "size": 2097152
+    },
+    {
+     "md5": "ab5445b032eaa4c7d2fef63c34fa407c",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part06",
+     "size": 2097152
+    },
+    {
+     "md5": "21a0ce69fda8f80216021d5afa9cef5f",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part07",
+     "size": 2097152
+    },
+    {
+     "md5": "7320f9dc665d2d7b03c39a8318f22919",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part08",
+     "size": 2097152
+    },
+    {
+     "md5": "f34805384af03cdf50fc19002eac427f",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part09",
+     "size": 2097152
+    },
+    {
+     "md5": "2688e3d772c8f633374953716fa2906d",
+     "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx.part10",
+     "size": 650164
+    }
+   ]
+  }
+ },
+ "files": [
+  {
+   "md5": "c9ecbe3dfb3e621fd9456c25bf27c567",
+   "path": "asr-zh-14m/encoder-epoch-99-avg-1.int8.onnx",
+   "size": 21621684
+  },
+  {
+   "md5": "2e9d02477ff9ed962947ffee2b8415e0",
+   "path": "asr-zh-14m/decoder-epoch-99-avg-1.int8.onnx",
+   "size": 1888682
+  },
+  {
+   "md5": "bdd63b53f8da4f1da03cc13a0af567c1",
+   "path": "asr-zh-14m/joiner-epoch-99-avg-1.int8.onnx",
+   "size": 1795562
+  },
+  {
+   "md5": "4c13b185ca1b5ab7df238a95cc891785",
+   "path": "asr-zh-14m/tokens.txt",
+   "size": 48697
+  }
+ ],
+ "model_id": "asr-zh-14m",
+ "name": "sherpa-onnx streaming Zipformer zh 14M (int8)",
+ "prepared_at": "2026-10-24",
+ "purpose": "时习 Shixi 识读模式（用户领读、App 听读纠错）的端侧流式语音识别模型",
+ "sensevoice": {
+  "files": [
+   {
+    "delivery": {
+     "method": "split_parts_contents_api",
+     "part_size": 2097152,
+     "parts": [
+      {
+       "md5": "50b5b4a4eca795600c39956feb4e52c1",
+       "path": "sensevoice/model.int8.onnx.part000",
+       "size": 2097152
+      },
+      {
+       "md5": "378f75e5e0e3f50ec3347d07b1ac88ac",
+       "path": "sensevoice/model.int8.onnx.part001",
+       "size": 2097152
+      },
+      {
+       "md5": "c934b02e6a2eb06263dba37a6bcb996a",
+       "path": "sensevoice/model.int8.onnx.part002",
+       "size": 2097152
+      },
+      {
+       "md5": "0baa6445054c245b24e6f91852855e51",
+       "path": "sensevoice/model.int8.onnx.part003",
+       "size": 2097152
+      },
+      {
+       "md5": "0e1eb0e72955b8bc79df38d728fb087d",
+       "path": "sensevoice/model.int8.onnx.part004",
+       "size": 2097152
+      },
+      {
+       "md5": "d69df9333b4f1b6a43fc494bf59213de",
+       "path": "sensevoice/model.int8.onnx.part005",
+       "size": 2097152
+      },
+      {
+       "md5": "58c9269ef84f36aa138711c8a4e92973",
+       "path": "sensevoice/model.int8.onnx.part006",
+       "size": 2097152
+      },
+      {
+       "md5": "28b5744ed833c0ae390712998a9a9e48",
+       "path": "sensevoice/model.int8.onnx.part007",
+       "size": 2097152
+      },
+      {
+       "md5": "26de54d73cfb208af6bc45532672e7fc",
+       "path": "sensevoice/model.int8.onnx.part008",
+       "size": 2097152
+      },
+      {
+       "md5": "fc4b9b23afb1e85e2925d274fbc46491",
+       "path": "sensevoice/model.int8.onnx.part009",
+       "size": 2097152
+      },
+      {
+       "md5": "27c00acb13b7116dddaeca694a2178a3",
+       "path": "sensevoice/model.int8.onnx.part010",
+       "size": 2097152
+      },
+      {
+       "md5": "5d3b12c5dfb49dab97dd2406e02438c2",
+       "path": "sensevoice/model.int8.onnx.part011",
+       "size": 2097152
+      },
+      {
+       "md5": "1cd66d76f707ce8a45037f36287379bb",
+       "path": "sensevoice/model.int8.onnx.part012",
+       "size": 2097152
+      },
+      {
+       "md5": "0c7b2dde89a482e1c156a5c3e195712c",
+       "path": "sensevoice/model.int8.onnx.part013",
+       "size": 2097152
+      },
+      {
+       "md5": "e46658bf86b3822ba5535f82cab088ea",
+       "path": "sensevoice/model.int8.onnx.part014",
+       "size": 2097152
+      },
+      {
+       "md5": "9673bb93f444f2bab04f5371973dc32e",
+       "path": "sensevoice/model.int8.onnx.part015",
+       "size": 2097152
+      },
+      {
+       "md5": "6969ad3ebef952b543906a63e0680404",
+       "path": "sensevoice/model.int8.onnx.part016",
+       "size": 2097152
+      },
+      {
+       "md5": "a4a88968f791e77d83546e77ce43db30",
+       "path": "sensevoice/model.int8.onnx.part017",
+       "size": 2097152
+      },
+      {
+       "md5": "d45c86262c56c5d0a5fedbe225dd650c",
+       "path": "sensevoice/model.int8.onnx.part018",
+       "size": 2097152
+      },
+      {
+       "md5": "724f2bea133c75d9aae8404f71c6edf1",
+       "path": "sensevoice/model.int8.onnx.part019",
+       "size": 2097152
+      },
+      {
+       "md5": "9081fff7948a235ea44f25ed9a27b393",
+       "path": "sensevoice/model.int8.onnx.part020",
+       "size": 2097152
+      },
+      {
+       "md5": "f13aab2cd3b39c5a36bb772215d57779",
+       "path": "sensevoice/model.int8.onnx.part021",
+       "size": 2097152
+      },
+      {
+       "md5": "6bfc27ff78740816733a656cffb8b1ea",
+       "path": "sensevoice/model.int8.onnx.part022",
+       "size": 2097152
+      },
+      {
+       "md5": "e2f4a603084b418361f76ae350568657",
+       "path": "sensevoice/model.int8.onnx.part023",
+       "size": 2097152
+      },
+      {
+       "md5": "9ef5d62aa3c841b93a2be3adc3376bc7",
+       "path": "sensevoice/model.int8.onnx.part024",
+       "size": 2097152
+      },
+      {
+       "md5": "ae3b81225a6431736a16580d53820653",
+       "path": "sensevoice/model.int8.onnx.part025",
+       "size": 2097152
+      },
+      {
+       "md5": "fdf67990a333e5be179d1a76021148af",
+       "path": "sensevoice/model.int8.onnx.part026",
+       "size": 2097152
+      },
+      {
+       "md5": "1de4e510616402696d0b30d04548d231",
+       "path": "sensevoice/model.int8.onnx.part027",
+       "size": 2097152
+      },
+      {
+       "md5": "cbfe0a803ef5b855fcc3d3217ad85075",
+       "path": "sensevoice/model.int8.onnx.part028",
+       "size": 2097152
+      },
+      {
+       "md5": "e7875f5e7c69753e8287216dd7998519",
+       "path": "sensevoice/model.int8.onnx.part029",
+       "size": 2097152
+      },
+      {
+       "md5": "182bbf259f93eb372389767b341463cc",
+       "path": "sensevoice/model.int8.onnx.part030",
+       "size": 2097152
+      },
+      {
+       "md5": "29bb3fe711b40fd8ed9f850a2dfd808f",
+       "path": "sensevoice/model.int8.onnx.part031",
+       "size": 2097152
+      },
+      {
+       "md5": "5398d8f6f47354c2883a8cbdc32cdaad",
+       "path": "sensevoice/model.int8.onnx.part032",
+       "size": 2097152
+      },
+      {
+       "md5": "3e23dedf85b0b3eabf1dd8edf7c35990",
+       "path": "sensevoice/model.int8.onnx.part033",
+       "size": 2097152
+      },
+      {
+       "md5": "5c605c796b34e9f13bdb94d350d2f1cf",
+       "path": "sensevoice/model.int8.onnx.part034",
+       "size": 2097152
+      },
+      {
+       "md5": "ed937e4831a1f4420376a7588716c97b",
+       "path": "sensevoice/model.int8.onnx.part035",
+       "size": 2097152
+      },
+      {
+       "md5": "641baf385c3a32f62844aa29b7fe2fcc",
+       "path": "sensevoice/model.int8.onnx.part036",
+       "size": 2097152
+      },
+      {
+       "md5": "1a71901a8b7de1a48299e4eb50180c03",
+       "path": "sensevoice/model.int8.onnx.part037",
+       "size": 2097152
+      },
+      {
+       "md5": "582d064855d6dd20bec3608c5a57fb04",
+       "path": "sensevoice/model.int8.onnx.part038",
+       "size": 2097152
+      },
+      {
+       "md5": "542d2f33224d2e04d26f1bf3eee86a1e",
+       "path": "sensevoice/model.int8.onnx.part039",
+       "size": 2097152
+      },
+      {
+       "md5": "91fac18c02ad462d6002ffa926533a2a",
+       "path": "sensevoice/model.int8.onnx.part040",
+       "size": 2097152
+      },
+      {
+       "md5": "745b7c751b413ecbfd69dc9287dc5622",
+       "path": "sensevoice/model.int8.onnx.part041",
+       "size": 2097152
+      },
+      {
+       "md5": "73f15c8b9c507dfbff655d6c42f99365",
+       "path": "sensevoice/model.int8.onnx.part042",
+       "size": 2097152
+      },
+      {
+       "md5": "12c6ddd98a2e9ad7557f1bbd3687d0b6",
+       "path": "sensevoice/model.int8.onnx.part043",
+       "size": 2097152
+      },
+      {
+       "md5": "4b52e4c0e134da35e0c096e1de7f4c17",
+       "path": "sensevoice/model.int8.onnx.part044",
+       "size": 2097152
+      },
+      {
+       "md5": "bccc0f84a2d88c5e3aac0dbdb4b9339b",
+       "path": "sensevoice/model.int8.onnx.part045",
+       "size": 2097152
+      },
+      {
+       "md5": "6636dad8cc5a072f1928fe6409d7f877",
+       "path": "sensevoice/model.int8.onnx.part046",
+       "size": 2097152
+      },
+      {
+       "md5": "ed66c7bac856a8003dc6f31b18fee744",
+       "path": "sensevoice/model.int8.onnx.part047",
+       "size": 2097152
+      },
+      {
+       "md5": "f4b3e9bd0fa7c48ad5364d3472f1fedc",
+       "path": "sensevoice/model.int8.onnx.part048",
+       "size": 2097152
+      },
+      {
+       "md5": "3fd48e20f36cd441fa98e8351beb2718",
+       "path": "sensevoice/model.int8.onnx.part049",
+       "size": 2097152
+      },
+      {
+       "md5": "f51dacdf19363a5e225d26aaf3abf614",
+       "path": "sensevoice/model.int8.onnx.part050",
+       "size": 2097152
+      },
+      {
+       "md5": "2643c392ca5df3d85e6a8c0a671e02ec",
+       "path": "sensevoice/model.int8.onnx.part051",
+       "size": 2097152
+      },
+      {
+       "md5": "cc51aa91fd5447f39b714061c0c37355",
+       "path": "sensevoice/model.int8.onnx.part052",
+       "size": 2097152
+      },
+      {
+       "md5": "781ea447542ff5378aa8f8685bff85a1",
+       "path": "sensevoice/model.int8.onnx.part053",
+       "size": 2097152
+      },
+      {
+       "md5": "8ec6a6298ac02ef757559107926c225a",
+       "path": "sensevoice/model.int8.onnx.part054",
+       "size": 2097152
+      },
+      {
+       "md5": "117f08a303eef0a43247152abc50e017",
+       "path": "sensevoice/model.int8.onnx.part055",
+       "size": 2097152
+      },
+      {
+       "md5": "5463f70956e6e068e9b621cdad461e3f",
+       "path": "sensevoice/model.int8.onnx.part056",
+       "size": 2097152
+      },
+      {
+       "md5": "c45d1ba9e0f52c7519afbe0e3fe08dc9",
+       "path": "sensevoice/model.int8.onnx.part057",
+       "size": 2097152
+      },
+      {
+       "md5": "d5c11513f92cda7af54dc2337e80069d",
+       "path": "sensevoice/model.int8.onnx.part058",
+       "size": 2097152
+      },
+      {
+       "md5": "1982e775d387429937d7ec032b2d9188",
+       "path": "sensevoice/model.int8.onnx.part059",
+       "size": 2097152
+      },
+      {
+       "md5": "9bd557d82bbdc9ba5e93fc0da59ed657",
+       "path": "sensevoice/model.int8.onnx.part060",
+       "size": 2097152
+      },
+      {
+       "md5": "2c0cb8dfdf67c2620296ded8431a63c7",
+       "path": "sensevoice/model.int8.onnx.part061",
+       "size": 2097152
+      },
+      {
+       "md5": "5f9c9b3b9cfbcdb7463e0f16060252e1",
+       "path": "sensevoice/model.int8.onnx.part062",
+       "size": 2097152
+      },
+      {
+       "md5": "97200d2ba7e6fa490025d40644c01789",
+       "path": "sensevoice/model.int8.onnx.part063",
+       "size": 2097152
+      },
+      {
+       "md5": "db626529a421e3a34e9853ebd241bccc",
+       "path": "sensevoice/model.int8.onnx.part064",
+       "size": 2097152
+      },
+      {
+       "md5": "4495982d2c6134017c86b789315f409e",
+       "path": "sensevoice/model.int8.onnx.part065",
+       "size": 2097152
+      },
+      {
+       "md5": "c2d4e159ebf0e25bb7d26f03b90dcbed",
+       "path": "sensevoice/model.int8.onnx.part066",
+       "size": 2097152
+      },
+      {
+       "md5": "7d27abc0805787d5aee0d910af4623e9",
+       "path": "sensevoice/model.int8.onnx.part067",
+       "size": 2097152
+      },
+      {
+       "md5": "fe19232c92bc3304c7146133f229773f",
+       "path": "sensevoice/model.int8.onnx.part068",
+       "size": 2097152
+      },
+      {
+       "md5": "f9eec93aa8bb06cfd70a6932a9893854",
+       "path": "sensevoice/model.int8.onnx.part069",
+       "size": 2097152
+      },
+      {
+       "md5": "e1c03e3aa96109f84337f9b4487a55c7",
+       "path": "sensevoice/model.int8.onnx.part070",
+       "size": 2097152
+      },
+      {
+       "md5": "70740b44c2da249091e0208e1ecb237f",
+       "path": "sensevoice/model.int8.onnx.part071",
+       "size": 2097152
+      },
+      {
+       "md5": "6da45be15a1b7043ec267b5d5c0f0cfc",
+       "path": "sensevoice/model.int8.onnx.part072",
+       "size": 2097152
+      },
+      {
+       "md5": "c9950808787be85e8a0e9c7b06b09c3e",
+       "path": "sensevoice/model.int8.onnx.part073",
+       "size": 2097152
+      },
+      {
+       "md5": "4d05c5980789e1bccabcd60a9e9b69ed",
+       "path": "sensevoice/model.int8.onnx.part074",
+       "size": 2097152
+      },
+      {
+       "md5": "fdaa684ff9e519a23acf8e83449828ac",
+       "path": "sensevoice/model.int8.onnx.part075",
+       "size": 2097152
+      },
+      {
+       "md5": "3e42e3ea477b5ad4be6919c1c8664797",
+       "path": "sensevoice/model.int8.onnx.part076",
+       "size": 2097152
+      },
+      {
+       "md5": "169ba7460f7415364da5589dfb17782b",
+       "path": "sensevoice/model.int8.onnx.part077",
+       "size": 2097152
+      },
+      {
+       "md5": "e70f5a7d733b835e0db41f9860e49e53",
+       "path": "sensevoice/model.int8.onnx.part078",
+       "size": 2097152
+      },
+      {
+       "md5": "91ce947a58f393f3aa268ed7d2b473ab",
+       "path": "sensevoice/model.int8.onnx.part079",
+       "size": 2097152
+      },
+      {
+       "md5": "97fdae6c773c8b313e094fd594468b7e",
+       "path": "sensevoice/model.int8.onnx.part080",
+       "size": 2097152
+      },
+      {
+       "md5": "986b21f2f5af0bcd160899495dd5a82e",
+       "path": "sensevoice/model.int8.onnx.part081",
+       "size": 2097152
+      },
+      {
+       "md5": "c4796e1e4938425defde23187036d009",
+       "path": "sensevoice/model.int8.onnx.part082",
+       "size": 2097152
+      },
+      {
+       "md5": "9afb9cef0f2af4d03a72cb72790def9a",
+       "path": "sensevoice/model.int8.onnx.part083",
+       "size": 2097152
+      },
+      {
+       "md5": "d2b171aac780d941b360d90e3688e732",
+       "path": "sensevoice/model.int8.onnx.part084",
+       "size": 2097152
+      },
+      {
+       "md5": "ee4b093894b048f2a578daa133eb339e",
+       "path": "sensevoice/model.int8.onnx.part085",
+       "size": 2097152
+      },
+      {
+       "md5": "d7cc15de475146fcf82ba1047582ca55",
+       "path": "sensevoice/model.int8.onnx.part086",
+       "size": 2097152
+      },
+      {
+       "md5": "253f0e4a0e6e1facc09e93801663e0d8",
+       "path": "sensevoice/model.int8.onnx.part087",
+       "size": 2097152
+      },
+      {
+       "md5": "1b8956411ad191d8d80078f47b7568e3",
+       "path": "sensevoice/model.int8.onnx.part088",
+       "size": 2097152
+      },
+      {
+       "md5": "38ae4bfe119743e52c7b79f14e861771",
+       "path": "sensevoice/model.int8.onnx.part089",
+       "size": 2097152
+      },
+      {
+       "md5": "83a0f69cf41efa5c8081558aa42bbdc1",
+       "path": "sensevoice/model.int8.onnx.part090",
+       "size": 2097152
+      },
+      {
+       "md5": "e114fae527431aa64eb03d7411578f0e",
+       "path": "sensevoice/model.int8.onnx.part091",
+       "size": 2097152
+      },
+      {
+       "md5": "439460555ee7c0eff6e6dd6297ebf5d3",
+       "path": "sensevoice/model.int8.onnx.part092",
+       "size": 2097152
+      },
+      {
+       "md5": "0916df637e2e0ab4285c5460fb8103eb",
+       "path": "sensevoice/model.int8.onnx.part093",
+       "size": 2097152
+      },
+      {
+       "md5": "ec16d3b6c46632a36c1fce91acd0b875",
+       "path": "sensevoice/model.int8.onnx.part094",
+       "size": 2097152
+      },
+      {
+       "md5": "451c6ed52b67f73880906759d0ec2d82",
+       "path": "sensevoice/model.int8.onnx.part095",
+       "size": 2097152
+      },
+      {
+       "md5": "81063cc2557e2dfe386a8831255be474",
+       "path": "sensevoice/model.int8.onnx.part096",
+       "size": 2097152
+      },
+      {
+       "md5": "2cbc60688554899c67c0b2165ff80e3b",
+       "path": "sensevoice/model.int8.onnx.part097",
+       "size": 2097152
+      },
+      {
+       "md5": "dcf455bcf12480876729443f13bd0b36",
+       "path": "sensevoice/model.int8.onnx.part098",
+       "size": 2097152
+      },
+      {
+       "md5": "71fba66766dcf0262ba57788f64b621c",
+       "path": "sensevoice/model.int8.onnx.part099",
+       "size": 2097152
+      },
+      {
+       "md5": "0e3e340b98c819d2075c129b2975a084",
+       "path": "sensevoice/model.int8.onnx.part100",
+       "size": 2097152
+      },
+      {
+       "md5": "ad2c2cdf6f5a59ad509ccce59d12f0ed",
+       "path": "sensevoice/model.int8.onnx.part101",
+       "size": 2097152
+      },
+      {
+       "md5": "85f7fa1a039b083b3c0c346a591f4f23",
+       "path": "sensevoice/model.int8.onnx.part102",
+       "size": 2097152
+      },
+      {
+       "md5": "3e117ab4eef4b28e35ca637b185a44e8",
+       "path": "sensevoice/model.int8.onnx.part103",
+       "size": 2097152
+      },
+      {
+       "md5": "413defae60a5a8bdb12f963ecdc28186",
+       "path": "sensevoice/model.int8.onnx.part104",
+       "size": 2097152
+      },
+      {
+       "md5": "69ff090bb66a42a3d168f2794cfdbd4b",
+       "path": "sensevoice/model.int8.onnx.part105",
+       "size": 2097152
+      },
+      {
+       "md5": "b4be6ff15976f2d31c3c01a91152ec84",
+       "path": "sensevoice/model.int8.onnx.part106",
+       "size": 2097152
+      },
+      {
+       "md5": "68d51043fda095cdeb8063c3f978d3fa",
+       "path": "sensevoice/model.int8.onnx.part107",
+       "size": 2097152
+      },
+      {
+       "md5": "056e7f5f1b03de110455f6369d3b3f0d",
+       "path": "sensevoice/model.int8.onnx.part108",
+       "size": 2097152
+      },
+      {
+       "md5": "93fa2e620cfe8ec86ccee1965b7cd39a",
+       "path": "sensevoice/model.int8.onnx.part109",
+       "size": 2097152
+      },
+      {
+       "md5": "2ffcd043d9814f341c294edacf10d212",
+       "path": "sensevoice/model.int8.onnx.part110",
+       "size": 2097152
+      },
+      {
+       "md5": "01e49d9028a44ca21ae4db0b7de83f54",
+       "path": "sensevoice/model.int8.onnx.part111",
+       "size": 2097152
+      },
+      {
+       "md5": "e12bfa6992313bb120fb90a6ddef96e5",
+       "path": "sensevoice/model.int8.onnx.part112",
+       "size": 2097152
+      },
+      {
+       "md5": "d59b3151106c06a12fee8d0b60a268dd",
+       "path": "sensevoice/model.int8.onnx.part113",
+       "size": 2097152
+      },
+      {
+       "md5": "2718f06fa0b824c59006d1acdf8fd20f",
+       "path": "sensevoice/model.int8.onnx.part114",
+       "size": 158513
+      }
+     ]
+    },
+    "md5": "0e8e550411d3589be9f0af06f1c8fec3",
+    "name": "sensevoice-model.int8.onnx",
+    "repo_path": "sensevoice/model.int8.onnx",
+    "size": 239233841
+   },
+   {
+    "delivery": {
+     "method": "whole_contents_api"
+    },
+    "md5": "17cdd9d527315e28553153706d23c719",
+    "name": "sensevoice-tokens.txt",
+    "repo_path": "sensevoice/tokens.txt",
+    "size": 315894
+   }
+  ],
+  "version": 1
+ },
+ "target_repo": "gitee shixi-models (private)",
+ "total_bytes": 25354625,
+ "upstream": "csukuangfj/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23",
+ "upstream_url": "https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-zh-14M-2023-02-23",
+ "verified_against": "songdu-player AsrModelStore.FILES (size + md5 全对)",
+ "version": "epoch-99-avg-1 int8 (upstream 2023-02-23)",
+ "kokoro": {
+  "version": 1,
+  "model_id": "kokoro-int8-multi-lang-v1_1",
+  "name": "sherpa-onnx Kokoro multi-lang v1.1 int8 (zh+en)",
+  "upstream": "sherpa-onnx kokoro-int8-multi-lang-v1_1 (hexgrad/Kokoro-82M-v1.1-zh)",
+  "license": "Apache-2.0",
+  "files": [
+   {
+    "name": "model.int8.onnx",
+    "repo_path": "kokoro/model.int8.onnx",
+    "size": 114299010,
+    "md5": "a21ff1c0248269580698be8735272f9e",
+    "delivery": {
+     "method": "split_parts_contents_api",
+     "part_size": 2097152,
+     "parts": [
+      {
+       "path": "kokoro/model.int8.onnx.part000",
+       "size": 2097152,
+       "md5": "c63b4c10452a7524b064d662922e8290"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part001",
+       "size": 2097152,
+       "md5": "a427cc34447a537724380ed2f36e57ca"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part002",
+       "size": 2097152,
+       "md5": "a7b9fbeb86a0138ad1ba297e041533c6"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part003",
+       "size": 2097152,
+       "md5": "6dcb92eb3591600290dc745981402716"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part004",
+       "size": 2097152,
+       "md5": "2f87e804ce3d5069614f35c0df0b4887"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part005",
+       "size": 2097152,
+       "md5": "0bc087ba77c9a714e049cda224dded19"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part006",
+       "size": 2097152,
+       "md5": "1cdebd191e7326729fdc4ae9ba6b6303"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part007",
+       "size": 2097152,
+       "md5": "fbe592f1e21378b8c02fa20a1a86853d"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part008",
+       "size": 2097152,
+       "md5": "4c0fbe1891b53a848e1489af957c4875"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part009",
+       "size": 2097152,
+       "md5": "9945259cc640146a9dc06579f401bf03"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part010",
+       "size": 2097152,
+       "md5": "46de58faa37497efede0121f5b4eb07c"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part011",
+       "size": 2097152,
+       "md5": "83a950410f7aaeacd3c2e0d2bfdb5688"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part012",
+       "size": 2097152,
+       "md5": "085cdcf2b0645b1ec4e7a27292fd1c18"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part013",
+       "size": 2097152,
+       "md5": "769697d9b936d76a94185ecd6f19906a"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part014",
+       "size": 2097152,
+       "md5": "a3ae03f79afdcd7ff50a6548dd7c01b1"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part015",
+       "size": 2097152,
+       "md5": "4b54f5c036bf8bd0dd47958f34a4741a"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part016",
+       "size": 2097152,
+       "md5": "cc17e101811c5f7fa89d5b9184c80d68"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part017",
+       "size": 2097152,
+       "md5": "2edebd0ad46bf728ccaa3c0d57e00cbe"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part018",
+       "size": 2097152,
+       "md5": "df92753e4618e02c74ed11e9735d9582"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part019",
+       "size": 2097152,
+       "md5": "89bff13da54bd8eee3df11ecbfe8947f"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part020",
+       "size": 2097152,
+       "md5": "4a4fc750ee679919a49af39e0227383b"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part021",
+       "size": 2097152,
+       "md5": "4e3732bda6136827ad5643472744aa18"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part022",
+       "size": 2097152,
+       "md5": "eb54b9fcbb8386cd523d75a6e5ac7883"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part023",
+       "size": 2097152,
+       "md5": "f904fa6c7f25867c584a1efc495a6078"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part024",
+       "size": 2097152,
+       "md5": "15ddd5ff32753083db0c98954e667e4b"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part025",
+       "size": 2097152,
+       "md5": "088fa13408a82373b3d4e66a47ccfccc"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part026",
+       "size": 2097152,
+       "md5": "24359ff185c7c98d9bc2630dda8e6038"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part027",
+       "size": 2097152,
+       "md5": "4345e040fba531bfa3c0b2b548cf929c"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part028",
+       "size": 2097152,
+       "md5": "afa1eb948abf33d456775a9af8ab9ce7"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part029",
+       "size": 2097152,
+       "md5": "a0bd0a0b117c7154043cd466b6a61d5c"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part030",
+       "size": 2097152,
+       "md5": "4ade1d13be85df7c7ed022c04a16f378"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part031",
+       "size": 2097152,
+       "md5": "0d4b041ee1e1d305f676c7f4268c3d99"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part032",
+       "size": 2097152,
+       "md5": "7035186de013875ca1374ac2d30d836e"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part033",
+       "size": 2097152,
+       "md5": "c7ee388e76ded62ffb221ef3919869fd"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part034",
+       "size": 2097152,
+       "md5": "d95362c64416f10c372aaaa5e100d500"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part035",
+       "size": 2097152,
+       "md5": "686f2273896b8e9ad6813ff68f1cf36b"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part036",
+       "size": 2097152,
+       "md5": "ec3ad692411be6897d280d3caab8ad73"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part037",
+       "size": 2097152,
+       "md5": "3e9443d38e6f50396cd82f81ea3c9117"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part038",
+       "size": 2097152,
+       "md5": "ce1451898b8c7b1cf1c15ac94c35f0ab"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part039",
+       "size": 2097152,
+       "md5": "5ccc7580e2f0ef6c89c0d06c6a788c04"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part040",
+       "size": 2097152,
+       "md5": "4603ab101734229065567979f49648ed"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part041",
+       "size": 2097152,
+       "md5": "45fea001beda1d1398df64ad46ce8291"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part042",
+       "size": 2097152,
+       "md5": "a376759ad967b34ce66cac107555b881"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part043",
+       "size": 2097152,
+       "md5": "778847b782b99a8221abfb14e98326ab"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part044",
+       "size": 2097152,
+       "md5": "1e58e68ae58f93a8329ce869b9e5c177"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part045",
+       "size": 2097152,
+       "md5": "f7282db1cdfa00c89d1e81dbc3b99710"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part046",
+       "size": 2097152,
+       "md5": "4d218b972713e6cbbc3817869c0a94d8"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part047",
+       "size": 2097152,
+       "md5": "d0d308b6138fb4f1dbdd86ed41925da7"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part048",
+       "size": 2097152,
+       "md5": "c7a089d6e751d2f2cc6fd0837de69fe0"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part049",
+       "size": 2097152,
+       "md5": "a7cf188d04c7cceb956ffbc04e7138b7"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part050",
+       "size": 2097152,
+       "md5": "a090b5216912eff010f5e1bb70d91080"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part051",
+       "size": 2097152,
+       "md5": "41b273446a13e5bf9f7d35491fc4e9d6"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part052",
+       "size": 2097152,
+       "md5": "05875e22e961dff4b4170ac403097c35"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part053",
+       "size": 2097152,
+       "md5": "05e4853e12c2fc8ecb4eb52b5ca59df9"
+      },
+      {
+       "path": "kokoro/model.int8.onnx.part054",
+       "size": 1052802,
+       "md5": "82b287b5e7bd8b07d1393395b0e9caa8"
+      }
+     ]
+    }
+   },
+   {
+    "name": "voices.bin",
+    "repo_path": "kokoro/voices.bin",
+    "size": 53790720,
+    "md5": "e8ce4d88460a380e48ddb5e4263a49e2",
+    "delivery": {
+     "method": "split_parts_contents_api",
+     "part_size": 2097152,
+     "parts": [
+      {
+       "path": "kokoro/voices.bin.part000",
+       "size": 2097152,
+       "md5": "01eb17f55e8841e6583bc075c02db49a"
+      },
+      {
+       "path": "kokoro/voices.bin.part001",
+       "size": 2097152,
+       "md5": "2948e1f7b72440b479053d32e27e92e1"
+      },
+      {
+       "path": "kokoro/voices.bin.part002",
+       "size": 2097152,
+       "md5": "ed94d410951078a1a3cfbd39a021af7b"
+      },
+      {
+       "path": "kokoro/voices.bin.part003",
+       "size": 2097152,
+       "md5": "36c271a0d357debc8bbb804782d8e8e5"
+      },
+      {
+       "path": "kokoro/voices.bin.part004",
+       "size": 2097152,
+       "md5": "2a8a69f4d97990cf18ed554c825f23ef"
+      },
+      {
+       "path": "kokoro/voices.bin.part005",
+       "size": 2097152,
+       "md5": "e6786d7a2392e8e39c2e5273826ba993"
+      },
+      {
+       "path": "kokoro/voices.bin.part006",
+       "size": 2097152,
+       "md5": "b4c98e5b099f7aea7d3040afa065951d"
+      },
+      {
+       "path": "kokoro/voices.bin.part007",
+       "size": 2097152,
+       "md5": "d29f8db045134ce4f079f5ea3c92781e"
+      },
+      {
+       "path": "kokoro/voices.bin.part008",
+       "size": 2097152,
+       "md5": "6541c1d55a84c21693215be75e8a4729"
+      },
+      {
+       "path": "kokoro/voices.bin.part009",
+       "size": 2097152,
+       "md5": "83b97729a5d4b8fff5c80a3050218102"
+      },
+      {
+       "path": "kokoro/voices.bin.part010",
+       "size": 2097152,
+       "md5": "b7f0185428c6203d096a4499f764a728"
+      },
+      {
+       "path": "kokoro/voices.bin.part011",
+       "size": 2097152,
+       "md5": "2cf2286777ad6e4df7b3f7762ef07b1f"
+      },
+      {
+       "path": "kokoro/voices.bin.part012",
+       "size": 2097152,
+       "md5": "3b394a90c9fa3e27854fc38eba85a2a9"
+      },
+      {
+       "path": "kokoro/voices.bin.part013",
+       "size": 2097152,
+       "md5": "b4db65a36d604d73eaef3f6a6f0527fb"
+      },
+      {
+       "path": "kokoro/voices.bin.part014",
+       "size": 2097152,
+       "md5": "858def52c3f21b16835eee1cd05c5984"
+      },
+      {
+       "path": "kokoro/voices.bin.part015",
+       "size": 2097152,
+       "md5": "1480303a4dca163f2a947b6a464d58d1"
+      },
+      {
+       "path": "kokoro/voices.bin.part016",
+       "size": 2097152,
+       "md5": "3c11b92106c61bb0637c8e41be3c441d"
+      },
+      {
+       "path": "kokoro/voices.bin.part017",
+       "size": 2097152,
+       "md5": "03ce830f7d6d885ec0306b7bb5fe7960"
+      },
+      {
+       "path": "kokoro/voices.bin.part018",
+       "size": 2097152,
+       "md5": "c475a835d7709480d2435cf052c9ddc1"
+      },
+      {
+       "path": "kokoro/voices.bin.part019",
+       "size": 2097152,
+       "md5": "156106b63d50870fec25e9faa60f9e2b"
+      },
+      {
+       "path": "kokoro/voices.bin.part020",
+       "size": 2097152,
+       "md5": "103929d0f81b29bce4f63cea1f743c6b"
+      },
+      {
+       "path": "kokoro/voices.bin.part021",
+       "size": 2097152,
+       "md5": "c125cf7e00b3a39f4cebc6d548ef3478"
+      },
+      {
+       "path": "kokoro/voices.bin.part022",
+       "size": 2097152,
+       "md5": "c6b23737f9b5495122356128a1a39523"
+      },
+      {
+       "path": "kokoro/voices.bin.part023",
+       "size": 2097152,
+       "md5": "b6c86df42f27b7a9e7368a43765d3ed2"
+      },
+      {
+       "path": "kokoro/voices.bin.part024",
+       "size": 2097152,
+       "md5": "7a0dfa320345f05d1302c5eeccf5c68c"
+      },
+      {
+       "path": "kokoro/voices.bin.part025",
+       "size": 1361920,
+       "md5": "b51fc8c0c9d48b5fc140240f01561568"
+      }
+     ]
+    }
+   },
+   {
+    "name": "lexicon-us-en.txt",
+    "repo_path": "kokoro/lexicon-us-en.txt",
+    "size": 5956885,
+    "md5": "2a81179a24887b3e69006c34aea7c2be",
+    "delivery": {
+     "method": "split_parts_contents_api",
+     "part_size": 2097152,
+     "parts": [
+      {
+       "path": "kokoro/lexicon-us-en.txt.part000",
+       "size": 2097152,
+       "md5": "146d258e6f009d7d756eebd17e5797bc"
+      },
+      {
+       "path": "kokoro/lexicon-us-en.txt.part001",
+       "size": 2097152,
+       "md5": "f2d3fb4eec38ad9423794e1176049cb4"
+      },
+      {
+       "path": "kokoro/lexicon-us-en.txt.part002",
+       "size": 1762581,
+       "md5": "d798e67d5da3d22dfed7b89ee43a533b"
+      }
+     ]
+    }
+   },
+   {
+    "name": "lexicon-zh.txt",
+    "repo_path": "kokoro/lexicon-zh.txt",
+    "size": 2119465,
+    "md5": "0bd249482642dc036f0fc1f36be3e239",
+    "delivery": {
+     "method": "split_parts_contents_api",
+     "part_size": 2097152,
+     "parts": [
+      {
+       "path": "kokoro/lexicon-zh.txt.part000",
+       "size": 2097152,
+       "md5": "c3f6b036acfdbe6791b3d1de89ff2ba2"
+      },
+      {
+       "path": "kokoro/lexicon-zh.txt.part001",
+       "size": 22313,
+       "md5": "65eb40170e86f5d1f5eaebf573697c02"
+      }
+     ]
+    }
+   },
+   {
+    "name": "tokens.txt",
+    "repo_path": "kokoro/tokens.txt",
+    "size": 1111,
+    "md5": "0ed710184a1ece5a4fd565e28f5062bb",
+    "delivery": {
+     "method": "whole_contents_api"
+    }
+   },
+   {
+    "name": "date-zh.fst",
+    "repo_path": "kokoro/date-zh.fst",
+    "size": 59154,
+    "md5": "890614d590edb97bd4d8f5d1bc1f5716",
+    "delivery": {
+     "method": "whole_contents_api"
+    }
+   },
+   {
+    "name": "number-zh.fst",
+    "repo_path": "kokoro/number-zh.fst",
+    "size": 64482,
+    "md5": "dae4cf36435bf851298fa4e45120575b",
+    "delivery": {
+     "method": "whole_contents_api"
+    }
+   },
+   {
+    "name": "phone-zh.fst",
+    "repo_path": "kokoro/phone-zh.fst",
+    "size": 88630,
+    "md5": "8060ff7b81c8726bae4dadeb431212f0",
+    "delivery": {
+     "method": "whole_contents_api"
+    }
+   },
+   {
+    "name": "espeak-ng-data.zip",
+    "repo_path": "kokoro/espeak-ng-data.zip",
+    "size": 9014002,
+    "md5": "2a93db18eddc1bda988b158baef86896",
+    "delivery": {
+     "method": "split_parts_contents_api",
+     "part_size": 2097152,
+     "parts": [
+      {
+       "path": "kokoro/espeak-ng-data.zip.part000",
+       "size": 2097152,
+       "md5": "5a4dc2b59e71824070f97728af98e649"
+      },
+      {
+       "path": "kokoro/espeak-ng-data.zip.part001",
+       "size": 2097152,
+       "md5": "76512d0b6e40cb9e75b9ca2513a431db"
+      },
+      {
+       "path": "kokoro/espeak-ng-data.zip.part002",
+       "size": 2097152,
+       "md5": "604ff731dcc292f0c67b02b76690e56c"
+      },
+      {
+       "path": "kokoro/espeak-ng-data.zip.part003",
+       "size": 2097152,
+       "md5": "8328b0fe9bc9593b1993a97b0860efa9"
+      },
+      {
+       "path": "kokoro/espeak-ng-data.zip.part004",
+       "size": 625394,
+       "md5": "fd66a5b15c71562317756f2bc0ddff7d"
+      }
+     ]
+    },
+    "extract_to": "espeak-ng-data"
+   },
+   {
+    "name": "dict.zip",
+    "repo_path": "kokoro/dict.zip",
+    "size": 5218274,
+    "md5": "be79a8a86bb0f8052c954e65b1eaf128",
+    "delivery": {
+     "method": "split_parts_contents_api",
+     "part_size": 2097152,
+     "parts": [
+      {
+       "path": "kokoro/dict.zip.part000",
+       "size": 2097152,
+       "md5": "87f2cf60846daa1a8b36477ca0a960dd"
+      },
+      {
+       "path": "kokoro/dict.zip.part001",
+       "size": 2097152,
+       "md5": "a17639e360378ef7da5ee6a54670b7ef"
+      },
+      {
+       "path": "kokoro/dict.zip.part002",
+       "size": 1023970,
+       "md5": "0e43eeb2eef8571a0a137317f8687078"
+      }
+     ]
+    },
+    "extract_to": "dict"
+   }
+  ]
+ }
+}
